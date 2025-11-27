@@ -1,0 +1,9 @@
+# Configurações padrão para Produtor-Consumidor
+produtores=3
+consumidores=3
+tamanho_buffer=10
+itens_produtor=20
+tempo_min_producao=2
+tempo_max_producao=6
+tempo_min_consumo=1
+tempo_max_consumo=4

@@ -1,0 +1,7 @@
+# Configurações do Barbeiro Dorminhoco
+cadeiras_espera=4
+clientes=20
+tempo_chegada_min=10
+tempo_chegada_max=40
+tempo_corte_min=30
+tempo_corte_max=60

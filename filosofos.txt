@@ -1,0 +1,8 @@
+# Configurações do jantar dos filósofos
+filosofos=5
+tempo_execucao=20
+tempo_pensar_min=50
+tempo_pensar_max=120
+tempo_comer_min=40
+tempo_comer_max=90
+solucao=simetria
